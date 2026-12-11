@@ -1,6 +1,8 @@
 # Pinball Senja — Pelabuhan Kiko
 
 [![make.fun · best-pinball-game-20261208-1600](https://make.fun/badge/best-pinball-game-20261208-1600.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600?utm_source=github&utm_medium=readme&utm_campaign=best-pinball-game-20261208-1600)
+[![rank](https://make.fun/badge/best-pinball-game-20261208-1600/bornr791-afk/pinball-senja-pelabuhan-kiko/rank.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-pinball-game-20261208-1600)
+[![reward](https://make.fun/badge/best-pinball-game-20261208-1600/bornr791-afk/pinball-senja-pelabuhan-kiko/reward.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600?utm_source=github&utm_medium=readme&utm_campaign=best-pinball-game-20261208-1600)
 
 Game pinball di browser desktop, berbahasa Indonesia, bertema senja di pelabuhan. Kiko si kucing menonton dari atas meja sementara kamu menjaga bola tetap hidup: bumper, slingshot, jalur lampu, target, dan satu ramp melengkung yang memberi 500 poin.
 
